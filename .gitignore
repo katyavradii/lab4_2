@@ -1,0 +1,28 @@
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+bin/
+obj/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.recipe
+*.lastbuildstate
+*.log
+
+# Visual Studio & VS Code local files
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
